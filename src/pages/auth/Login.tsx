@@ -17,7 +17,7 @@ export default function Login() {
     if (user) {
       navigate('/dashboard');
     }
-    
+
     const state = location.state as { message?: string };
     if (state?.message) {
       setMessage(state.message);
@@ -41,7 +41,11 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 dark:bg-dark-900 flex items-center justify-center">
+    <div className="min-h-screen bg-gray-100 dark:bg-dark-900 flex flex-col items-center justify-center px-4">
+      <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-center text-gray-900 dark:text-white mb-6">
+        MICHU PHARMACY
+      </h1>
+
       <div className="bg-white dark:bg-dark-800 p-8 rounded-lg shadow-md w-full max-w-md">
         <div className="flex items-center justify-center mb-8">
           <LogIn className="h-8 w-8 text-indigo-600 dark:text-indigo-400" />
